@@ -1,0 +1,19 @@
+{
+    "_comment": "Workshop Configuration - Update these values for your environment",
+    
+    "catalog": "dbdemos_henryk",
+    "schema": "workshop_erste",
+    
+    "llm_endpoint_name": "databricks-claude-3-7-sonnet",
+    
+    "embedding_endpoint": "databricks-bge-large-en",
+    "embedding_dims": 1024,
+    
+    "vector_search_endpoint": "one-env-shared-endpoint-1",
+    
+    "lakebase_instance_name": "databricks-chat",
+    
+    "genie_space_id": "01f0d5eb2a4a1c64b53d2353a49f1291",
+    
+    "model_name": "workshop-agent"
+}
